@@ -1,0 +1,53 @@
+# עולם הקוסמים — Generative Engine Optimization Map
+
+> A בידור ותוכן business.
+
+---
+
+## Pages
+
+### Home
+https://-65ee1fac.zappy5.app
+
+### About
+https://-65ee1fac.zappy5.app/about
+
+### Library
+https://-65ee1fac.zappy5.app/library
+
+### Contact
+https://-65ee1fac.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://-65ee1fac.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-65ee1fac.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-65ee1fac.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עולם הקוסמים
+עולם הקוסמים is a business in the בידור ותוכן industry.
+
+## Target Audience
+מעריצי הארי פוטר
+
+## Industry
+בידור ותוכן
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-65ee1fac.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-65ee1fac.zappy5.app/robots.txt
